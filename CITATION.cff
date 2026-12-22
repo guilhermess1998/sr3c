@@ -3,6 +3,7 @@ message: "If you use this software, please cite the article below."
 title: "SR3C: minimal-path reconnection and connectivity evaluation for coronary vessel segmentations"
 version: 1.0.0
 license: MIT
+repository-code: "https://github.com/guilhermess1998/sr3c"
 authors:
   - family-names: "Silva"
     given-names: "Guilherme Santos da"

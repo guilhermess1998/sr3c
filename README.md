@@ -127,7 +127,7 @@ earlier on another computer, with an NVIDIA GTX 1050, Python 3.14 and PyTorch 2.
 [What to expect](#what-to-expect) shows how close the two runs are.
 
 ```bash
-git clone <this repository> sr3c
+git clone https://github.com/guilhermess1998/sr3c.git
 cd sr3c
 python -m venv .venv
 # Linux / macOS
