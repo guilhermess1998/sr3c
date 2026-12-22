@@ -1,0 +1,31 @@
+name: dca1
+role: validacao_externa
+
+# Verificado por scripts/inventory_data.py em 2026-07-28.
+root: data/raw/dca1/Database_134_Angiograms
+n_pairs: 134            # a pagina do CIMAT diz 130; o conteudo real sao 134
+image_pattern: "{id}.pgm"
+mask_pattern: "{id}_gt.pgm"
+ids: [1, 134]           # intervalo contiguo, sem faltas
+size: [300, 300]
+format: pgm
+channels: 1
+
+# Cinco ground truths tem valores intermediarios (44, 66, 70, 73, 79).
+# Poucos pixels, mas relevantes para Betti. Limiar unico e explicito:
+gt_threshold: 128
+
+# Mascara do campo de visao do intensificador de imagem.
+# 24.2% dos falsos positivos do baseline Frangi ficavam na borda circular do
+# equipamento. erode=2 e o maior valor em que nenhuma imagem perde mais de 1%
+# do ground truth. Ver src/sr3c/data/fov.py.
+fov:
+  threshold: 0.06
+  erode: 2
+
+citation: >
+  Cervantes-Sanchez, F.; Cruz-Aceves, I.; Hernandez-Aguirre, A.;
+  Hernandez-Gonzalez, M. A.; Solorio-Meza, S. E. Automatic Segmentation of
+  Coronary Arteries in X-ray Angiograms using Multiscale Analysis and
+  Artificial Neural Networks. Applied Sciences, 9(24):5507, 2019.
+ethics: R-2019-1001-078 (IMSS, UMAE T1-Leon)

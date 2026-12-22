@@ -1,0 +1,19 @@
+# Split PROVISORIO do DCA1 para o teste decisivo do ADR 0003.
+#
+# ATENCAO: o ADR 0002 (protocolo experimental) ainda esta em aberto. Este split
+# existe para permitir treinar UMA rede e responder se a recursao supera o
+# controle de dilatacao. Nao e o protocolo final da dissertacao.
+#
+# Gerado deterministicamente com numpy default_rng(20260729), embaralhando os ids
+# 1..134 e cortando em 88/19/27 (aprox. 65/15/20%).
+# Os ids estao escritos explicitamente, e nao recalculados em tempo de execucao,
+# para que nenhuma mudanca futura de versao do numpy altere o split.
+
+seed: 20260729
+n_train: 88
+n_val: 19
+n_test: 27
+
+train: [1, 2, 3, 4, 7, 10, 12, 13, 15, 16, 19, 20, 22, 23, 25, 26, 27, 28, 29, 30, 32, 34, 35, 37, 39, 42, 43, 44, 45, 47, 49, 50, 51, 53, 54, 55, 58, 60, 61, 62, 64, 65, 69, 71, 72, 73, 74, 76, 79, 81, 83, 84, 86, 88, 89, 90, 91, 92, 94, 96, 97, 100, 101, 102, 103, 106, 107, 109, 110, 111, 112, 114, 115, 116, 117, 118, 120, 122, 123, 124, 125, 126, 127, 129, 130, 132, 133, 134]
+val: [5, 8, 14, 17, 21, 36, 48, 52, 56, 57, 59, 70, 77, 87, 93, 95, 98, 105, 128]
+test: [6, 9, 11, 18, 24, 31, 33, 38, 40, 41, 46, 63, 66, 67, 68, 75, 78, 80, 82, 85, 99, 104, 108, 113, 119, 121, 131]

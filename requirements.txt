@@ -1,0 +1,15 @@
+# Python 3.11 or newer. The full reproduction was last checked with Python 3.12.10,
+# numpy 2.5.5, scipy 1.18.1, scikit-image 0.26.0, pandas 3.1.2 and matplotlib 3.11.2.
+#
+# PyTorch is installed separately, because the right build depends on your GPU and
+# CUDA version: see https://pytorch.org/get-started/locally/ (the check above used
+# torch 2.14.1 with CUDA 12.6). Everything also runs on the CPU, only slower.
+
+numpy>=1.26
+scipy>=1.11
+scikit-image>=0.22
+Pillow>=10.0
+PyYAML>=6.0
+pandas>=2.0
+matplotlib>=3.8
+pytest>=8.0

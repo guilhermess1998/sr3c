@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "SR3C: minimal-path reconnection and connectivity evaluation for coronary vessel segmentations"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Silva"
+    given-names: "Guilherme Santos da"
+  - family-names: "Rodrigues"
+    given-names: "Érick Oliveira"
+  - family-names: "Ribeiro"
+    given-names: "Matheus Henrique Dal Molin"
+keywords:
+  - coronary angiography
+  - vessel segmentation
+  - topology
+  - minimal path
+  - connectivity
+preferred-citation:
+  type: article
+  title: "Minimal-path reconnection of coronary vessel segmentations in X-ray angiography evaluated against pixel-matched controls"
+  status: submitted
+  authors:
+    - family-names: "Silva"
+      given-names: "Guilherme Santos da"
+    - family-names: "Rodrigues"
+      given-names: "Érick Oliveira"
+    - family-names: "Ribeiro"
+      given-names: "Matheus Henrique Dal Molin"

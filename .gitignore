@@ -1,0 +1,19 @@
+# Datasets: downloaded by scripts/fetch_data.py, not redistributed here.
+/data/
+
+# Outputs of the experiments and of the figure script: regenerated, not versioned.
+/results/
+/figures/
+examples/*.png
+
+# Code and weights of the external models (FR-UNet, DeepSA): cloned from their
+# official repositories, see the README.
+/experiments/externos/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/

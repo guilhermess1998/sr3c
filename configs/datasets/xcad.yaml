@@ -1,0 +1,50 @@
+name: xcad
+role: principal
+
+# VERIFICADO EM DISCO em 2026-07-30 por scripts/inventory_data.py.
+# A estrutura confere exatamente com o descrito no paper.
+root: data/raw/xcad/XCAD
+size: [512, 512]
+
+# Layout por diretorios paralelos: images/ e masks/ com nomes identicos.
+# Os ids sao descobertos por listagem ordenada, nao gerados.
+image_dir: test/images
+mask_dir: test/masks
+
+splits:
+  # As 126 anotadas sao o split de TESTE do protocolo original (auto-supervisionado).
+  # Ver docs/decisions/0002-protocolo-experimental.md antes de usa-las para treino.
+  test_labeled:
+    n: 126
+    images: test/images
+    masks: test/masks
+    fg_fraction: 0.0572     # fracao media de pixel de vaso, medida
+  train_unlabeled:
+    n: 1621
+    images: train/trainB    # angiogramas sem rotulo
+  background_unlabeled:
+    n: 1621
+    images: train/trainC    # imagens de fundo, sem contraste
+
+gt_threshold: 128     # manter consistente com dca1.yaml
+
+# Mascara de campo de visao: o XCAD e 512x512 sem a borda circular do
+# intensificador que o DCA1 tem. Verificar antes de aplicar a mesma logica.
+fov:
+  threshold: 0.0      # 0 desativa; revisar apos inspecao visual
+  erode: 0
+
+# Valores VERIFICADOS nas fontes primarias (Ma et al. 2021, tabela p.7;
+# Shi et al. 2023, tabela 1). Os dois concordam entre si.
+# ATENCAO: o valor 0.755 usado na proposta inicial do projeto NAO se confirma
+# em nenhuma das duas fontes e foi descartado.
+reference_dice:
+  ssvs_self_supervised: 0.557
+  darl_self_supervised: 0.636
+  freecos_self_supervised: 0.661
+  unet_supervised_upper_bound: 0.724
+
+citation: >
+  Ma, Y. et al. Self-Supervised Vessel Segmentation via Adversarial Learning.
+  ICCV 2021.
+source: https://github.com/AISIGSJTU/SSVS

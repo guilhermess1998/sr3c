@@ -1,0 +1,36 @@
+[project]
+name = "sr3c"
+version = "1.0.0"
+description = "Minimal-path reconnection and connectivity evaluation for coronary vessel segmentations in X-ray angiography"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+  { name = "Guilherme Santos da Silva" },
+  { name = "Érick Oliveira Rodrigues" },
+  { name = "Matheus Henrique Dal Molin Ribeiro" },
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "scikit-image>=0.22",
+  "Pillow>=10.0",
+  "PyYAML>=6.0",
+  "pandas>=2.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
