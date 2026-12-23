@@ -1,6 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below."
 title: "SR3C: minimal-path reconnection and connectivity evaluation for coronary vessel segmentations"
+abstract: >-
+  Training-free post-processing that reconnects fragmented coronary vessel
+  segmentations in X-ray angiography through minimal paths over the probability map
+  of the network, together with pixel-matched controls and a landmark-pair
+  reachability task to evaluate connectivity. The repository includes the weights of
+  the three U-Nets and the scripts that reproduce the experiments on the DCA1 and
+  XCAD datasets.
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/guilhermess1998/sr3c"
