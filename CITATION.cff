@@ -9,6 +9,11 @@ abstract: >-
   the three U-Nets and the scripts that reproduce the experiments on the DCA1 and
   XCAD datasets.
 version: 1.0.0
+doi: 10.5281/zenodo.25580560
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25580561
+    description: "Version 1.0.0, used in the article"
 license: MIT
 repository-code: "https://github.com/guilhermess1998/sr3c"
 authors:

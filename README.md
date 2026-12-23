@@ -1,5 +1,7 @@
 # SR3C: minimal-path reconnection of coronary vessel segmentations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25580560.svg)](https://doi.org/10.5281/zenodo.25580560)
+
 This repository contains the code of the article
 
 > G. S. da Silva, É. O. Rodrigues, M. H. D. M. Ribeiro. *Minimal-path reconnection of
@@ -394,6 +396,10 @@ Tests that need the datasets or the external models are skipped when those are m
 ## Citation and license
 
 If you use this code, please cite the article above (see also `CITATION.cff`). The code is
+archived on Zenodo under the DOI
+[10.5281/zenodo.25580560](https://doi.org/10.5281/zenodo.25580560), which always points to
+the latest version. Version 1.0.0, used in the article, has the DOI
+[10.5281/zenodo.25580561](https://doi.org/10.5281/zenodo.25580561). The code is
 released under the MIT license. The software is registered at the Brazilian National
 Institute of Industrial Property (INPI, BR 51 2026 012948-6).
 
